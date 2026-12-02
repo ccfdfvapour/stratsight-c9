@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+backend/data/*.sqlite*
+frontend/node_modules/
+frontend/dist/
+.env
+.idea/workspace.xml
+.idea/shelf/
+output/playwright/
+.playwright-cli/
+*.log

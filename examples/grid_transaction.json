@@ -1,0 +1,15 @@
+{
+  "match_id": "grid-example-ascent-01",
+  "map": "Ascent",
+  "round": 5,
+  "source": "synthetic-grid-adapter-example",
+  "events": [
+    {"id":"start","time":0,"action":"team-started-round","actor":{"team":"NOVA"},"details":{"side":"defense"}},
+    {"id":"op-loadout","time":0,"action":"player-purchased-item","actor":{"name":"Kestrel","team":"NOVA"},"details":{"weapon":"Operator","credits":6100,"spent":4700,"equipment_value":6100,"purchased":true,"side":"defense"}},
+    {"id":"flash","time":18,"action":"player-used-ability","actor":{"name":"Flint","team":"NOVA","position":[740,260]},"details":{"utility":"flash","target_position":[790,470],"affected":["Echo"],"side":"defense"}},
+    {"id":"opening","time":21,"action":"player-killed-player","actor":{"name":"Kestrel","team":"NOVA","position":[740,260]},"target":{"name":"Echo","team":"C9","position":[790,470]},"details":{"weapon":"Operator","peek":"passive","side":"defense"}},
+    {"id":"plant","time":52,"action":"player-planted-spike","actor":{"name":"Beacon","team":"C9","position":[740,260]},"details":{"site":"A","side":"attack"}},
+    {"id":"retake","time":68,"action":"team-started-retake","actor":{"team":"NOVA"},"details":{"site":"A","side":"defense"}},
+    {"id":"end","time":90,"action":"team-won-round","actor":{"team":"NOVA"}}
+  ]
+}

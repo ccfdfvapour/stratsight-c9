@@ -1,0 +1,23 @@
+### Health
+GET http://127.0.0.1:8077/api/health
+
+### Ascent / NOVA intelligence
+GET http://127.0.0.1:8077/api/analysis?map=Ascent&team=NOVA
+
+### Round replay
+GET http://127.0.0.1:8077/api/replay/demo-ascent-01/5
+
+### Deterministic brief (no credential required)
+POST http://127.0.0.1:8077/api/scout
+Content-Type: application/json
+
+{"map":"Haven","team":"NOVA"}
+
+### Download a brief
+GET http://127.0.0.1:8077/api/brief?map=Bind&team=NOVA
+
+### Import a GRID-style adapter fixture
+POST http://127.0.0.1:8077/api/ingest
+Content-Type: application/json
+
+< ../examples/grid_transaction.json
